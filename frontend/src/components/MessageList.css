@@ -1,0 +1,10 @@
+.message-list { display: flex; flex-direction: column; gap: 12px; }
+.message { display: flex; }
+.message.user { justify-content: flex-end; }
+.message.assistant { justify-content: flex-start; }
+.bubble { max-width: 70%; padding: 12px 16px; border-radius: 12px; font-size: 0.95rem; line-height: 1.5; }
+.message.user .bubble { background: #00d4ff18; border: 1px solid #00d4ff44; border-radius: 12px 2px 12px 12px; }
+.message.assistant .bubble { background: #ffffff08; border: 1px solid #ffffff18; border-radius: 2px 12px 12px 12px; color: #e0f8ff; }
+.role-label { font-size: 0.7rem; opacity: 0.6; display: block; margin-bottom: 4px; }
+.cursor { animation: blink 0.8s infinite; }
+@keyframes blink { 0%,100% { opacity: 1; } 50% { opacity: 0; } }

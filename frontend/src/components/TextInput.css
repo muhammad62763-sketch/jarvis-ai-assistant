@@ -1,0 +1,6 @@
+.text-input-wrap { display: flex; flex: 1; gap: 8px; }
+.text-input { flex: 1; padding: 10px 16px; border-radius: 50px; border: 1px solid #00d4ff44; background: #ffffff08; color: #fff; font-size: 0.95rem; outline: none; transition: border 0.2s; }
+.text-input:focus { border-color: #00d4ff; }
+.text-input::placeholder { color: #ffffff44; }
+.send-btn { padding: 10px 20px; border-radius: 50px; border: none; background: #00d4ff; color: #000; font-weight: 700; cursor: pointer; transition: opacity 0.2s; }
+.send-btn:disabled { opacity: 0.3; cursor: not-allowed; }

@@ -1,0 +1,8 @@
+.app { display: flex; flex-direction: column; height: 100vh; background: radial-gradient(ellipse at center, #001122 0%, #000000 100%); color: #00d4ff; }
+.header { display: flex; align-items: center; justify-content: space-between; padding: 12px 24px; border-bottom: 1px solid #00d4ff22; background: #00000088; backdrop-filter: blur(10px); }
+.logo { font-size: 1.4rem; font-weight: 700; letter-spacing: 4px; color: #00d4ff; text-shadow: 0 0 20px #00d4ff; }
+.main { display: flex; flex: 1; overflow: hidden; }
+.chat-panel { flex: 1; display: flex; flex-direction: column; overflow-y: auto; padding: 16px; }
+.side-panel { width: 280px; border-left: 1px solid #00d4ff22; overflow-y: auto; padding: 12px; }
+.partial-text { color: #00d4ff88; font-style: italic; font-size: 0.85rem; padding: 8px; margin-bottom: 8px; border-left: 2px solid #00d4ff44; }
+.footer { display: flex; align-items: center; gap: 12px; padding: 12px 24px; border-top: 1px solid #00d4ff22; background: #00000088; }
